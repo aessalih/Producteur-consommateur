@@ -1,0 +1,4 @@
+/home/vboxuser/Desktop/kafka-redis-springboot/producteur-consomateur/src/main/java/com/producteur_consomateur/demo/ProducteurConsomateurApplication.java
+/home/vboxuser/Desktop/kafka-redis-springboot/producteur-consomateur/src/main/java/com/producteur_consomateur/demo/controller/ControllerForKafka.java
+/home/vboxuser/Desktop/kafka-redis-springboot/producteur-consomateur/src/main/java/com/producteur_consomateur/demo/services/Consomateur.java
+/home/vboxuser/Desktop/kafka-redis-springboot/producteur-consomateur/src/main/java/com/producteur_consomateur/demo/services/Producteur.java
